@@ -57,6 +57,7 @@ The global AI-driven Knowledge Management market size is estimated at **$7.7B in
 | **Guru** | ~$2.5M ARR (Private) | $25.00/user/month | 30-day free trial limit (10-seat minimum commitment) | AI-powered knowledge management surfacing verified answers directly in Slack, browser, and enterprise workflows. |
 | **Slab** | ~$2.0M ARR (Private) | $6.67/user/month | 10 users free limit (Free plan up to 10 users & guests) | Modern knowledge base with AI-powered unified search across connected tools, focusing on streamlined internal documentation. |
 | **Nuclino** | <$1.0M ARR (Private) | $5.00/user/month | 50 items & 2GB storage free limit (Free plan with 50 items total) | Collaborative wiki with AI features, combining docs, real-time editing, and visual graph view for connected knowledge. |
+| **[Enhanciar](https://enhanciar.in/?utm_source=directory&utm_medium=listing&utm_campaign=akm-ai)** | Early-stage (private) | $35.00/user/month ($315/user/year paid once) | None, paid plans only (bring your own AI key) | Company brain that answers from Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a source link on every answer, then drafts the reply or ticket for a person to approve. Permission-aware, with an MCP server. |
 
 ---
 
